@@ -6,6 +6,10 @@ Full research paper here https://arxiv.org/abs/2603.16021
 
 ICM replaces framework-level orchestration with filesystem structure. Numbered folders represent stages. Markdown files carry the prompts and context that tell a single AI agent what role to play at each step. The result is a system where one agent, reading the right files at the right moment, does the work that would otherwise require a multi-agent framework.
 
+
+![Preview](preview.png)
+
+
 **Created by Jake Van Clief**
 
 ---
